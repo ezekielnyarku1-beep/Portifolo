@@ -104,8 +104,6 @@ img { display: block; max-width: 100%; height: auto; }
 }
 .frame-bar i { width: 10px; height: 10px; border-radius: 50%; background: #d4d8d1; }
 .frame-bar span { margin-left: 10px; background: #f0f2ee; border-radius: 999px; padding: 3px 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.frame-empty { aspect-ratio: 1440 / 940; display: flex; flex-direction: column; }
-.empty-note { flex: 1; display: grid; place-items: center; padding: 24px; text-align: center; color: var(--slate); font-size: var(--s1); background: repeating-linear-gradient(-45deg, #f6f7f4 0 12px, #eef0eb 12px 24px); }
 
 .project-text { padding-top: 8px; }
 .project h3 { font-size: clamp(2rem, 3.4vw, 3rem); line-height: 1; margin-bottom: 16px; }
