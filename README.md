@@ -12,15 +12,11 @@ python -m http.server 8000
 
 Then visit http://localhost:8000.
 
-## Make it yours — required before publishing
+## Editing
 
-1. Open `script.js` and set `portfolioConfig.email`, `portfolioConfig.github`, and `portfolioConfig.linkedin` to your real public contact details. They are intentionally blank: this site does **not** invent your contact information.
-2. Review the spelling of your name and all project descriptions in `index.html` / `script.js`.
-3. Replace project mockups with real screenshots when available. Current graphics are illustrative and are labeled as such.
-4. Check the two project URLs (Skillmate and Lucy Perfumes). They came from previously supplied project links, but could not be independently verified as accessible at creation time.
-5. Supply working URLs for HealthWell, Big B Royale, and Pathfinder if you want "Live project" links for them. Do not link to a private or broken deployment.
-6. Add real case-study details: your specific responsibilities, architecture decisions, challenges, and verified results. Do not fabricate performance statistics.
-7. If you have an approved public CV, add a PDF to the folder and a link to it in the navigation or hero. Avoid adding private details.
+- Projects, contact links, and text all live in `index.html`.
+- Project screenshots are in `assets/shots/` (1440 × 900 JPEGs of each live site). Retake them when a project changes.
+- The live site is served by GitHub Pages from the `main` branch: https://ezekielnyarku1-beep.github.io/Portifolo/
 
 ## Deployment on Vercel
 

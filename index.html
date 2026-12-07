@@ -3,135 +3,168 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#ffffff" />
-  <meta name="description" content="Ezekiel Nyarku builds websites and web apps for students and small businesses in Ghana." />
-  <meta property="og:title" content="Ezekiel Nyarku, web developer" />
-  <meta property="og:description" content="Websites and web apps for students and small businesses in Ghana." />
-  <title>Ezekiel Nyarku, web developer</title>
+  <meta name="theme-color" content="#d9ddd5" />
+  <meta name="description" content="Ezekiel Nyarku designs and builds websites and web apps for shops, students, and teams in Ghana." />
+  <meta property="og:title" content="Ezekiel Nyarku, web developer in Ghana" />
+  <meta property="og:description" content="Online shops, team tools, and web apps, with live links to each project." />
+  <meta property="og:image" content="assets/shots/big-b-royale.jpg" />
+  <title>Ezekiel Nyarku, web developer in Ghana</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Schibsted+Grotesk:ital,wght@0,400..700;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400..800&family=Funnel+Sans:ital,wght@0,400..700;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <script defer src="script.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header wrap">
-    <a class="brand" href="#main">Ezekiel Nyarku</a>
-    <nav aria-label="Main">
-      <a href="#work">Work</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#main">Ezekiel Nyarku</a>
+      <nav aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-gold btn-small" href="https://wa.me/233543915310" target="_blank" rel="noopener noreferrer">WhatsApp<span class="sr-only"> (opens in a new tab)</span></a>
+    </div>
   </header>
 
   <main id="main">
-    <section class="intro wrap" aria-label="Introduction">
-      <h1>I build websites and web apps for students and small businesses in Ghana.</h1>
-      <p>Storefronts, team tools, and practical web apps, from the first sketch to a working site. Open to projects, collaborations, and roles.</p>
+    <section class="intro wrap" aria-labelledby="intro-title">
+      <h1 id="intro-title">I design and build websites for shops, students, and teams in Ghana.</h1>
+      <div class="intro-row">
+        <p>I'm Ezekiel Nyarku, a full-stack developer. Below is real work you can open and try: online stores, a campus marketplace, and tools that teams use to track their work.</p>
+        <div class="intro-actions">
+          <a class="btn btn-gold" href="https://wa.me/233543915310" target="_blank" rel="noopener noreferrer">Chat on WhatsApp<span class="sr-only"> (opens in a new tab)</span></a>
+          <a class="btn btn-line" href="mailto:ezekielnyarku1@gmail.com">Email me</a>
+        </div>
+      </div>
     </section>
 
-    <section id="work" aria-labelledby="work-title">
-      <h2 id="work-title" class="sr-only">Work</h2>
+    <section id="work" class="work wrap" aria-labelledby="work-title">
+      <h2 id="work-title">Work</h2>
 
-      <article class="shop" style="--bg:#f5d547; --fg:#1a1600;">
-        <div class="wrap">
-          <h3 class="shop-name">Overview Teams</h3>
-          <div class="shop-row">
-            <div class="shop-text">
-              <p class="shop-desc">A project tracker where teams manage issues, projects, and progress, with separate access for super admins, admins, and members.</p>
-              <p class="shop-stack">Full-stack web app<br>React, Node.js, Express, Prisma, Neon Postgres</p>
-            </div>
-            <div class="shop-links">
-              <a class="primary" href="https://teamflow-dun-ten.vercel.app" target="_blank" rel="noopener noreferrer">Visit site<span class="sr-only"> (opens in a new tab)</span></a>
-              <button type="button" data-project="teams">Case study</button>
-              <a href="https://github.com/ezekielnyarku1-beep/Teamflow" target="_blank" rel="noopener noreferrer">Code<span class="sr-only"> on GitHub (opens in a new tab)</span></a>
-            </div>
+      <article class="project">
+        <a class="frame" href="https://teamflow-dun-ten.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open Overview Teams (opens in a new tab)">
+          <span class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>teamflow-dun-ten.vercel.app</span></span>
+          <img src="assets/shots/overview-teams.jpg" width="1440" height="900" alt="The Overview Teams sign-in page" />
+        </a>
+        <div class="project-text">
+          <h3>Overview Teams</h3>
+          <p class="project-desc">A project tracker where teams manage issues, projects, and progress. Super admins, admins, and members each see and do different things.</p>
+          <p class="stack">React, Node.js, Express, Prisma, Neon Postgres</p>
+          <div class="project-links">
+            <a class="btn btn-solid" href="https://teamflow-dun-ten.vercel.app" target="_blank" rel="noopener noreferrer">Visit site<span class="sr-only"> (opens in a new tab)</span></a>
+            <a class="btn btn-line" href="https://github.com/ezekielnyarku1-beep/Teamflow" target="_blank" rel="noopener noreferrer">View code<span class="sr-only"> on GitHub (opens in a new tab)</span></a>
           </div>
+          <details>
+            <summary>More about this project</summary>
+            <p>A web app for tracking project work: teams, issues, projects, and progress, with an audit log and archived items that can be restored.</p>
+            <p>The main pieces are role-based access at three levels, team and project management with labels and cycles, and a tested database layer with separate development and test databases.</p>
+          </details>
         </div>
       </article>
 
-      <article class="shop" style="--bg:#1f5c43; --fg:#eaf4ee;">
-        <div class="wrap">
-          <h3 class="shop-name">Skillmate</h3>
-          <div class="shop-row">
-            <div class="shop-text">
-              <p class="shop-desc">A marketplace where students find and book services from other students on campus.</p>
-              <p class="shop-stack">Web app<br>JavaScript, Supabase</p>
-            </div>
-            <div class="shop-links">
-              <a class="primary" href="https://skillmate-six.vercel.app/login.html" target="_blank" rel="noopener noreferrer">Visit site<span class="sr-only"> (opens in a new tab)</span></a>
-              <button type="button" data-project="skillmate">Case study</button>
-            </div>
+      <article class="project">
+        <a class="frame" href="https://skillmate-six.vercel.app/login.html" target="_blank" rel="noopener noreferrer" aria-label="Open Skill Flex (opens in a new tab)">
+          <span class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>skillmate-six.vercel.app</span></span>
+          <img src="assets/shots/skillmate.jpg" width="1440" height="900" loading="lazy" alt="The Skill Flex sign-in page, with the line: A little help. A lot of possibility." />
+        </a>
+        <div class="project-text">
+          <h3>Skill Flex</h3>
+          <p class="project-desc">A campus marketplace where students find help from other students, or offer their own skills as services.</p>
+          <p class="stack">JavaScript, Supabase, Vercel</p>
+          <div class="project-links">
+            <a class="btn btn-solid" href="https://skillmate-six.vercel.app/login.html" target="_blank" rel="noopener noreferrer">Visit site<span class="sr-only"> (opens in a new tab)</span></a>
           </div>
+          <details>
+            <summary>More about this project</summary>
+            <p>Students can discover providers, explore services, and coordinate bookings on campus.</p>
+            <p>The work covered service discovery, provider profiles, messaging, the booking flow, and a responsive interface that works on phones.</p>
+          </details>
         </div>
       </article>
 
-      <article class="shop" style="--bg:#bfe0cc; --fg:#0f3b26;">
-        <div class="wrap">
-          <h3 class="shop-name">HealthWell</h3>
-          <div class="shop-row">
-            <div class="shop-text">
-              <p class="shop-desc">A symptom check-in where people tap where it hurts on a body map, pick from a searchable symptom library, and answer follow-up questions one at a time.</p>
-              <p class="shop-stack">Prototype<br>HTML, CSS, JavaScript, Firebase Auth</p>
-            </div>
-            <div class="shop-links">
-              <button type="button" data-project="healthwell">Case study</button>
-              <a href="https://github.com/ezekielnyarku1-beep/healthwell" target="_blank" rel="noopener noreferrer">Code<span class="sr-only"> on GitHub (opens in a new tab)</span></a>
-            </div>
+      <article class="project">
+        <a class="frame" href="https://royal-b.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open Big B Royale (opens in a new tab)">
+          <span class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>royal-b.vercel.app</span></span>
+          <img src="assets/shots/big-b-royale.jpg" width="1440" height="900" loading="lazy" alt="The Big B Royale home page, with a photo of the founder and buttons to shop the collection" />
+        </a>
+        <div class="project-text">
+          <h3>Big B Royale</h3>
+          <p class="project-desc">An online store for a Ghanaian gift brand: personalised gifts, watches, and jewellery, ordered through WhatsApp.</p>
+          <p class="stack">Next.js, TypeScript, Tailwind CSS, Supabase</p>
+          <div class="project-links">
+            <a class="btn btn-solid" href="https://royal-b.vercel.app" target="_blank" rel="noopener noreferrer">Visit site<span class="sr-only"> (opens in a new tab)</span></a>
+            <a class="btn btn-line" href="https://github.com/ezekielnyarku1-beep/Royal-B-" target="_blank" rel="noopener noreferrer">View code<span class="sr-only"> on GitHub (opens in a new tab)</span></a>
           </div>
+          <details>
+            <summary>More about this project</summary>
+            <p>The home page opens with a photo slideshow that visitors can pause, swipe, or move through with the keyboard. It stops when someone prefers reduced motion.</p>
+            <p>The shop has categories and live catalogue prices, a three-step WhatsApp ordering flow, and account sign-up with password recovery.</p>
+          </details>
         </div>
       </article>
 
-      <article class="shop" style="--bg:#ff6a2b; --fg:#1c0800;">
-        <div class="wrap">
-          <h3 class="shop-name">Pathfinder</h3>
-          <div class="shop-row">
-            <div class="shop-text">
-              <p class="shop-desc">A tracking dashboard for field teams, with separate sign-ins for technicians and for supervisors and admins.</p>
-              <p class="shop-stack">Web app<br>JavaScript, Firebase, PostgreSQL API</p>
-            </div>
-            <div class="shop-links">
-              <a class="primary" href="https://pathfinder-app-kohl.vercel.app" target="_blank" rel="noopener noreferrer">Visit site<span class="sr-only"> (opens in a new tab)</span></a>
-              <button type="button" data-project="pathfinder">Case study</button>
-              <a href="https://github.com/ezekielnyarku1-beep/tracepoint-2" target="_blank" rel="noopener noreferrer">Code<span class="sr-only"> on GitHub (opens in a new tab)</span></a>
-            </div>
+      <article class="project">
+        <a class="frame" href="https://lucy-perfumes-ghana.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Lucy Perfumes (opens in a new tab)">
+          <span class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>lucy-perfumes-ghana.vercel.app</span></span>
+          <img src="assets/shots/lucy-perfumes.jpg" width="1440" height="900" loading="lazy" alt="The Lucy Perfumes home page, headed: Discover the essence of elegance" />
+        </a>
+        <div class="project-text">
+          <h3>Lucy Perfumes</h3>
+          <p class="project-desc">An online shop for a fragrance brand, built to show the product well and make it easy to buy.</p>
+          <p class="stack">Web design, Firebase</p>
+          <div class="project-links">
+            <a class="btn btn-solid" href="https://lucy-perfumes-ghana.vercel.app/" target="_blank" rel="noopener noreferrer">Visit site<span class="sr-only"> (opens in a new tab)</span></a>
           </div>
+          <details>
+            <summary>More about this project</summary>
+            <p>A storefront that balances brand storytelling with simple product browsing: a campaign slideshow, a shop, a cart, and testimonials.</p>
+          </details>
         </div>
       </article>
 
-      <article class="shop" style="--bg:#f1cbbd; --fg:#4f1e12;">
-        <div class="wrap">
-          <h3 class="shop-name">Lucy Perfumes</h3>
-          <div class="shop-row">
-            <div class="shop-text">
-              <p class="shop-desc">An online shop for a fragrance brand, built around showing the product well and making it easy to buy.</p>
-              <p class="shop-stack">Online store<br>Web design, Firebase</p>
-            </div>
-            <div class="shop-links">
-              <a class="primary" href="https://lucy-perfumes-ghana.vercel.app/" target="_blank" rel="noopener noreferrer">Visit site<span class="sr-only"> (opens in a new tab)</span></a>
-              <button type="button" data-project="lucy">Case study</button>
-            </div>
+      <article class="project">
+        <a class="frame" href="https://pathfinder-app-kohl.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open Pathfinder (opens in a new tab)">
+          <span class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>pathfinder-app-kohl.vercel.app</span></span>
+          <img src="assets/shots/pathfinder.jpg" width="1440" height="900" loading="lazy" alt="The Pathfinder asset traceability sign-in page" />
+        </a>
+        <div class="project-text">
+          <h3>Pathfinder</h3>
+          <p class="project-desc">An asset-tracking system. Technicians sign in to a shared dashboard, and supervisors and admins have their own sign-in.</p>
+          <p class="stack">JavaScript, Firebase, Node.js, PostgreSQL</p>
+          <div class="project-links">
+            <a class="btn btn-solid" href="https://pathfinder-app-kohl.vercel.app" target="_blank" rel="noopener noreferrer">Visit site<span class="sr-only"> (opens in a new tab)</span></a>
+            <a class="btn btn-line" href="https://github.com/ezekielnyarku1-beep/tracepoint-2" target="_blank" rel="noopener noreferrer">View code<span class="sr-only"> on GitHub (opens in a new tab)</span></a>
           </div>
+          <details>
+            <summary>More about this project</summary>
+            <p>Built during practical project work. It covers account creation, sign-in, and password reset, and checks each person's role before opening the admin dashboard.</p>
+            <p>There's also an optional PostgreSQL API with token-based sign-in.</p>
+          </details>
         </div>
       </article>
 
-      <article class="shop" style="--bg:#091a73; --fg:#d4a73b;">
-        <div class="wrap">
-          <h3 class="shop-name">Big B Royale</h3>
-          <div class="shop-row">
-            <div class="shop-text">
-              <p class="shop-desc">A gift shop for personalised gifts, watches, and jewellery, where customers browse the catalogue and order through WhatsApp.</p>
-              <p class="shop-stack">Online store<br>Next.js, TypeScript, Tailwind, Supabase</p>
-            </div>
-            <div class="shop-links">
-              <a class="primary" href="https://royal-b.vercel.app" target="_blank" rel="noopener noreferrer">Visit site<span class="sr-only"> (opens in a new tab)</span></a>
-              <button type="button" data-project="bigb">Case study</button>
-              <a href="https://github.com/ezekielnyarku1-beep/Royal-B-" target="_blank" rel="noopener noreferrer">Code<span class="sr-only"> on GitHub (opens in a new tab)</span></a>
-            </div>
+      <article class="project">
+        <a class="frame frame-empty" href="https://github.com/ezekielnyarku1-beep/healthwell" target="_blank" rel="noopener noreferrer" aria-label="View the HealthWell code on GitHub (opens in a new tab)">
+          <span class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>github.com/ezekielnyarku1-beep/healthwell</span></span>
+          <span class="empty-note">No public demo yet. The code is on GitHub.</span>
+        </a>
+        <div class="project-text">
+          <h3>HealthWell</h3>
+          <p class="project-desc">A symptom check-in. People tap where they feel unwell on a body map, pick symptoms from a searchable list, and answer follow-up questions one at a time.</p>
+          <p class="stack">HTML, CSS, JavaScript, Firebase Auth</p>
+          <div class="project-links">
+            <a class="btn btn-line" href="https://github.com/ezekielnyarku1-beep/healthwell" target="_blank" rel="noopener noreferrer">View code<span class="sr-only"> on GitHub (opens in a new tab)</span></a>
           </div>
+          <details>
+            <summary>More about this project</summary>
+            <p>It gives no diagnosis or treatment advice on purpose. Symptom answers stay in the page's memory and are never saved or sent anywhere.</p>
+            <p>It has front and back body views with nine regions, a three-step selection flow, and a follow-up question engine that's easy to configure.</p>
+          </details>
         </div>
       </article>
     </section>
@@ -149,32 +182,19 @@
         <div><dt>Design and shipping</dt><dd>Figma, Canva, Git and GitHub, Vercel</dd></div>
       </dl>
     </section>
-
-    <section id="contact" class="contact wrap" aria-labelledby="contact-title">
-      <h2 id="contact-title">Have a project in mind? Tell me about it.</h2>
-      <ul class="contact-links">
-        <li><a id="email-link" href="#contact" hidden></a></li>
-        <li><a id="github-link" href="#contact" hidden>GitHub</a></li>
-        <li><a id="linkedin-link" href="#contact" hidden>LinkedIn</a></li>
-      </ul>
-    </section>
   </main>
 
-  <footer class="site-footer wrap">
-    <p>© <span id="year">2026</span> Ezekiel Nyarku</p>
-    <a href="#main">Back to top</a>
+  <footer id="contact" class="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <h2 id="contact-title">Have a project, a role, or a question? Get in touch.</h2>
+      <ul class="contact-list">
+        <li><a href="https://wa.me/233543915310" target="_blank" rel="noopener noreferrer"><span>WhatsApp</span><b>+233 54 391 5310</b></a></li>
+        <li><a href="mailto:ezekielnyarku1@gmail.com"><span>Email</span><b>ezekielnyarku1@gmail.com</b></a></li>
+        <li><a href="https://www.linkedin.com/in/ezekiel-nyarku-046940351/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><b>Ezekiel Nyarku</b></a></li>
+        <li><a href="https://github.com/ezekielnyarku1-beep" target="_blank" rel="noopener noreferrer"><span>GitHub</span><b>ezekielnyarku1-beep</b></a></li>
+      </ul>
+      <p class="fine">© <span id="year">2026</span> Ezekiel Nyarku</p>
+    </div>
   </footer>
-
-  <dialog class="case" id="case-dialog" aria-labelledby="dialog-title">
-    <button type="button" class="case-close">Close</button>
-    <p id="dialog-category" class="case-kind"></p>
-    <h2 id="dialog-title"></h2>
-    <p id="dialog-summary" class="case-summary"></p>
-    <h3>What I focused on</h3>
-    <p id="dialog-focus"></p>
-    <h3>Built with</h3>
-    <p id="dialog-stack"></p>
-    <a id="dialog-live" class="case-live" href="#" target="_blank" rel="noopener noreferrer" hidden>Visit site<span class="sr-only"> (opens in a new tab)</span></a>
-  </dialog>
 </body>
 </html>
