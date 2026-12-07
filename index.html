@@ -30,11 +30,28 @@
   <main id="main">
     <section class="intro wrap" aria-label="Introduction">
       <h1>I build websites and web apps for students and small businesses in Ghana.</h1>
-      <p>Storefronts, marketplaces, and practical tools, from the first sketch to a working site. Open to projects, collaborations, and roles.</p>
+      <p>Storefronts, team tools, and practical web apps, from the first sketch to a working site. Open to projects, collaborations, and roles.</p>
     </section>
 
     <section id="work" aria-labelledby="work-title">
       <h2 id="work-title" class="sr-only">Work</h2>
+
+      <article class="shop" style="--bg:#f5d547; --fg:#1a1600;">
+        <div class="wrap">
+          <h3 class="shop-name">Overview Teams</h3>
+          <div class="shop-row">
+            <div class="shop-text">
+              <p class="shop-desc">A project tracker where teams manage issues, projects, and progress, with separate access for super admins, admins, and members.</p>
+              <p class="shop-stack">Full-stack web app<br>React, Node.js, Express, Prisma, Neon Postgres</p>
+            </div>
+            <div class="shop-links">
+              <a class="primary" href="https://teamflow-dun-ten.vercel.app" target="_blank" rel="noopener noreferrer">Visit site<span class="sr-only"> (opens in a new tab)</span></a>
+              <button type="button" data-project="teams">Case study</button>
+              <a href="https://github.com/ezekielnyarku1-beep/Teamflow" target="_blank" rel="noopener noreferrer">Code<span class="sr-only"> on GitHub (opens in a new tab)</span></a>
+            </div>
+          </div>
+        </div>
+      </article>
 
       <article class="shop" style="--bg:#1f5c43; --fg:#eaf4ee;">
         <div class="wrap">
@@ -57,26 +74,12 @@
           <h3 class="shop-name">HealthWell</h3>
           <div class="shop-row">
             <div class="shop-text">
-              <p class="shop-desc">A symptom guide that walks people through a check-in and points them to safe next steps.</p>
-              <p class="shop-stack">Prototype<br>HTML, CSS, JavaScript, Firebase</p>
+              <p class="shop-desc">A symptom check-in where people tap where it hurts on a body map, pick from a searchable symptom library, and answer follow-up questions one at a time.</p>
+              <p class="shop-stack">Prototype<br>HTML, CSS, JavaScript, Firebase Auth</p>
             </div>
             <div class="shop-links">
               <button type="button" data-project="healthwell">Case study</button>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <article class="shop" style="--bg:#000000; --fg:#d9ad55;">
-        <div class="wrap">
-          <h3 class="shop-name">Big B Royale</h3>
-          <div class="shop-row">
-            <div class="shop-text">
-              <p class="shop-desc">A catalogue of personalised gifts, with orders placed straight through WhatsApp.</p>
-              <p class="shop-stack">Product catalogue<br>Next.js, TypeScript, Tailwind</p>
-            </div>
-            <div class="shop-links">
-              <button type="button" data-project="bigb">Case study</button>
+              <a href="https://github.com/ezekielnyarku1-beep/healthwell" target="_blank" rel="noopener noreferrer">Code<span class="sr-only"> on GitHub (opens in a new tab)</span></a>
             </div>
           </div>
         </div>
@@ -87,11 +90,13 @@
           <h3 class="shop-name">Pathfinder</h3>
           <div class="shop-row">
             <div class="shop-text">
-              <p class="shop-desc">A tracking system built during practical project work, for keeping progress and activity in one place.</p>
-              <p class="shop-stack">Web app<br>Dashboard and tracking</p>
+              <p class="shop-desc">A tracking dashboard for field teams, with separate sign-ins for technicians and for supervisors and admins.</p>
+              <p class="shop-stack">Web app<br>JavaScript, Firebase, PostgreSQL API</p>
             </div>
             <div class="shop-links">
+              <a class="primary" href="https://pathfinder-app-kohl.vercel.app" target="_blank" rel="noopener noreferrer">Visit site<span class="sr-only"> (opens in a new tab)</span></a>
               <button type="button" data-project="pathfinder">Case study</button>
+              <a href="https://github.com/ezekielnyarku1-beep/tracepoint-2" target="_blank" rel="noopener noreferrer">Code<span class="sr-only"> on GitHub (opens in a new tab)</span></a>
             </div>
           </div>
         </div>
@@ -112,6 +117,23 @@
           </div>
         </div>
       </article>
+
+      <article class="shop" style="--bg:#091a73; --fg:#d4a73b;">
+        <div class="wrap">
+          <h3 class="shop-name">Big B Royale</h3>
+          <div class="shop-row">
+            <div class="shop-text">
+              <p class="shop-desc">A gift shop for personalised gifts, watches, and jewellery, where customers browse the catalogue and order through WhatsApp.</p>
+              <p class="shop-stack">Online store<br>Next.js, TypeScript, Tailwind, Supabase</p>
+            </div>
+            <div class="shop-links">
+              <a class="primary" href="https://royal-b.vercel.app" target="_blank" rel="noopener noreferrer">Visit site<span class="sr-only"> (opens in a new tab)</span></a>
+              <button type="button" data-project="bigb">Case study</button>
+              <a href="https://github.com/ezekielnyarku1-beep/Royal-B-" target="_blank" rel="noopener noreferrer">Code<span class="sr-only"> on GitHub (opens in a new tab)</span></a>
+            </div>
+          </div>
+        </div>
+      </article>
     </section>
 
     <section id="about" class="about wrap" aria-labelledby="about-title">
@@ -122,8 +144,8 @@
         <p>I work the same way on every project. I find out what people actually need, design the simplest flow that does it, build it so it holds up, and keep refining after launch.</p>
       </div>
       <dl class="tools">
-        <div><dt>Frontend</dt><dd>HTML, CSS, JavaScript, React, Next.js</dd></div>
-        <div><dt>Backend and data</dt><dd>Firebase, Supabase, APIs, TypeScript</dd></div>
+        <div><dt>Frontend</dt><dd>HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind</dd></div>
+        <div><dt>Backend and data</dt><dd>Node.js, Express, Prisma, PostgreSQL, Supabase, Firebase</dd></div>
         <div><dt>Design and shipping</dt><dd>Figma, Canva, Git and GitHub, Vercel</dd></div>
       </dl>
     </section>

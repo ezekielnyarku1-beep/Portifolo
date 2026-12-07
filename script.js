@@ -10,6 +10,14 @@ const portfolioConfig = {
 };
 
 const projects = {
+  teams: {
+    kind: 'Full-stack web app, project tracking',
+    title: 'Overview Teams',
+    summary: 'A web app for tracking project work: teams, issues, projects, and progress, with an audit log and archived items that can be restored.',
+    focus: 'Role-based access with three levels (super admins, admins, members), team and project management, labels and cycles, and a tested database layer with separate development and test databases.',
+    stack: 'React and Vite on the front end; Node.js, Express, and Prisma on the back end; Neon Postgres and Neon Auth.',
+    url: 'https://teamflow-dun-ten.vercel.app'
+  },
   skillmate: {
     kind: 'Web app, campus marketplace',
     title: 'Skillmate',
@@ -29,26 +37,26 @@ const projects = {
   healthwell: {
     kind: 'Prototype, health information',
     title: 'HealthWell',
-    summary: 'A safety-oriented symptom guide that helps people describe how they feel without presenting unvalidated diagnoses.',
-    focus: 'Structured symptom selection, accessible interface patterns, user feedback, and emergency-sign guidance.',
+    summary: 'A safety-first symptom check-in. People pick where they feel unwell on a front and back body map, choose symptoms from a searchable library, and answer follow-up questions one at a time. It deliberately gives no diagnosis or treatment advice.',
+    focus: 'A three-step selection flow across nine body regions, a configurable follow-up question engine, and privacy by design: symptom answers stay in page memory and are never saved or sent anywhere.',
     stack: 'HTML, CSS, JavaScript, Firebase Authentication.',
     url: ''
   },
   bigb: {
-    kind: 'Product catalogue, custom gifts',
+    kind: 'Online store, personalised gifts',
     title: 'Big B Royale',
-    summary: 'A custom-gifts storefront and catalogue that supports product browsing and ordering through WhatsApp.',
-    focus: 'Product categories, catalogue presentation, responsive shopping UI, and clear order paths.',
-    stack: 'Next.js, TypeScript, Tailwind CSS.',
-    url: ''
+    summary: 'A storefront for a Ghanaian gift brand selling personalised gifts, watches, jewellery, and home essentials, with a three-step ordering flow through WhatsApp.',
+    focus: 'A photo hero that crossfades and can be paused, swiped, or used by keyboard; a shop with categories and live catalogue prices; account sign-up and password recovery; and reduced-motion support.',
+    stack: 'Next.js App Router, TypeScript, Tailwind CSS 4, Supabase.',
+    url: 'https://royal-b.vercel.app'
   },
   pathfinder: {
     kind: 'Web app, tracking system',
     title: 'Pathfinder',
-    summary: 'A tracking-system web application created during practical development work.',
-    focus: 'Organised information, tracking workflows, and functional web interface design.',
-    stack: 'Web technologies.',
-    url: ''
+    summary: 'A tracking system built during practical project work. Staff sign in to a shared dashboard, and supervisors and administrators get their own sign-in that checks their role first.',
+    focus: 'Account creation, sign-in, and password reset; role-based access for technicians, supervisors, and admins; and a data-backed dashboard, plus an optional PostgreSQL API with JWT authentication.',
+    stack: 'HTML and JavaScript, Firebase Authentication and Firestore, Node.js, PostgreSQL.',
+    url: 'https://pathfinder-app-kohl.vercel.app'
   }
 };
 
