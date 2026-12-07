@@ -3,310 +3,146 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#f3efe6" />
-  <meta name="description" content="Ezekiel Nyarku — full-stack developer in Ghana building thoughtful websites, products, and digital experiences." />
-  <meta property="og:title" content="Ezekiel Nyarku — Full-Stack Developer" />
-  <meta property="og:description" content="Selected web development projects, skills, and contact information." />
-  <title>Ezekiel Nyarku — Full-Stack Developer</title>
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="description" content="Ezekiel Nyarku builds websites and web apps for students and small businesses in Ghana." />
+  <meta property="og:title" content="Ezekiel Nyarku, web developer" />
+  <meta property="og:description" content="Websites and web apps for students and small businesses in Ghana." />
+  <title>Ezekiel Nyarku, web developer</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Schibsted+Grotesk:ital,wght@0,400..700;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-  <script>document.documentElement.classList.add('js');</script>
   <script defer src="script.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header" id="top">
-    <div class="container nav">
-      <a class="brand" href="#top" aria-label="Ezekiel Nyarku, back to top">
-        <span class="brand-mark">EN</span>
-        <span class="brand-name">Ezekiel Nyarku</span>
-      </a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="#work">Work</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#process">Process</a>
-      </nav>
-      <a class="nav-cta" href="#contact"><span class="pulse" aria-hidden="true"></span>Let's talk</a>
-      <button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="mobile-nav" aria-expanded="false">
-        <span></span><span></span>
-      </button>
-    </div>
-    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
-      <a href="#work">Work</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#process">Process</a><a href="#contact">Contact</a>
+  <header class="site-header wrap">
+    <a class="brand" href="#main">Ezekiel Nyarku</a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
   <main id="main">
-    <!-- HERO -->
-    <section class="hero container" aria-labelledby="hero-title">
-      <div class="hero-meta reveal">
-        <span class="label">Full-stack developer</span>
-        <span class="label">Based in Ghana <span class="sep">/</span> <span id="clock">--:--</span> GMT</span>
-        <span class="label status"><span class="pulse" aria-hidden="true"></span>Open to conversations</span>
-      </div>
-
-      <h1 id="hero-title" class="hero-title">
-        <span class="line reveal">I build web</span>
-        <span class="line reveal">products people</span>
-        <span class="line reveal"><em>actually</em> use<span class="accent">.</span></span>
-      </h1>
-
-      <div class="hero-bottom">
-        <p class="hero-intro reveal">I'm <strong>Ezekiel Nyarku</strong>, a developer who turns ideas into clean, functional digital products, from modern storefronts to useful web applications.</p>
-        <div class="hero-actions reveal">
-          <a class="btn btn-dark" href="#work">See my work <span aria-hidden="true">↓</span></a>
-          <a class="btn btn-ghost" href="#contact">Get in touch <span aria-hidden="true">→</span></a>
-        </div>
-      </div>
+    <section class="intro wrap" aria-label="Introduction">
+      <h1>I build websites and web apps for students and small businesses in Ghana.</h1>
+      <p>Storefronts, marketplaces, and practical tools, from the first sketch to a working site. Open to projects, collaborations, and roles.</p>
     </section>
 
-    <!-- MARQUEE -->
-    <section class="marquee" aria-label="Areas of expertise">
-      <div class="marquee-track" aria-hidden="true">
-        <span>Frontend development</span><i>✺</i><span>Full-stack applications</span><i>✺</i><span>UI / UX thinking</span><i>✺</i><span>E-commerce</span><i>✺</i><span>Web experiences</span><i>✺</i>
-        <span>Frontend development</span><i>✺</i><span>Full-stack applications</span><i>✺</i><span>UI / UX thinking</span><i>✺</i><span>E-commerce</span><i>✺</i><span>Web experiences</span><i>✺</i>
-      </div>
-      <p class="sr-only">Frontend development, full-stack applications, UI and UX thinking, e-commerce, web experiences.</p>
-    </section>
+    <section id="work" aria-labelledby="work-title">
+      <h2 id="work-title" class="sr-only">Work</h2>
 
-    <!-- WORK -->
-    <section class="section" id="work" aria-labelledby="work-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-num">(01)</span>
-          <h2 id="work-title">Selected <em>work</em></h2>
-          <p class="section-aside">Marketplaces, storefronts, and practical web tools, built to be used and designed to be felt.</p>
-        </div>
-
-        <div class="filters reveal" role="group" aria-label="Filter projects">
-          <button class="filter active" data-filter="all" aria-pressed="true">All <sup>05</sup></button>
-          <button class="filter" data-filter="applications" aria-pressed="false">Applications <sup>03</sup></button>
-          <button class="filter" data-filter="commerce" aria-pressed="false">E-commerce <sup>02</sup></button>
-        </div>
-
-        <div class="projects">
-          <!-- Skillmate -->
-          <article class="project project-feature reveal" data-category="applications">
-            <div class="visual v-skillmate" aria-hidden="true">
-              <div class="sk-window">
-                <div class="sk-nav"><b>skillmate<span>.</span></b><span class="sk-links">Explore · Services · Messages</span><span class="sk-avatar">EN</span></div>
-                <div class="sk-body">
-                  <small>For students, by students.</small>
-                  <p class="sk-title">Your next <em>connection</em><br>starts here.</p>
-                  <div class="sk-search">Search for a service <span>⌕</span></div>
-                  <div class="sk-chips"><span>✦ Creative</span><span>⌘ Tech</span><span>◈ Support</span></div>
-                </div>
-              </div>
-            </div>
-            <div class="project-info">
-              <div class="project-top"><span class="project-num">01</span><span class="project-meta">Web app · Marketplace</span></div>
-              <h3>Skillmate</h3>
-              <p>A student-focused marketplace built around discovering skills, connecting with providers, and arranging services on campus.</p>
-              <ul class="tags"><li>JavaScript</li><li>Supabase</li><li>Responsive UI</li></ul>
-              <div class="project-actions">
-                <button type="button" class="link-btn" data-project="skillmate">Case study <span aria-hidden="true">+</span></button>
-                <a class="link-btn link-live" href="https://skillmate-six.vercel.app/login.html" target="_blank" rel="noopener noreferrer">Visit site <span aria-hidden="true">↗</span></a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Lucy -->
-          <article class="project reveal" data-category="commerce">
-            <div class="visual v-lucy" aria-hidden="true">
-              <p class="lucy-word">LUCY</p>
-              <div class="bottle"><span class="bottle-cap"></span><span class="bottle-neck"></span><span class="bottle-body"><em>L</em></span></div>
-              <small class="lucy-tag">Discover your signature scent</small>
-            </div>
-            <div class="project-info">
-              <div class="project-top"><span class="project-num">02</span><span class="project-meta">E-commerce · Brand site</span></div>
-              <h3>Lucy Perfumes</h3>
-              <p>A fragrance storefront focused on product presentation and a polished shopping experience.</p>
-              <ul class="tags"><li>Web Design</li><li>Firebase</li><li>E-commerce</li></ul>
-              <div class="project-actions">
-                <button type="button" class="link-btn" data-project="lucy">Case study <span aria-hidden="true">+</span></button>
-                <a class="link-btn link-live" href="https://lucy-perfumes-ghana.vercel.app/" target="_blank" rel="noopener noreferrer">Visit site <span aria-hidden="true">↗</span></a>
-              </div>
-            </div>
-          </article>
-
-          <!-- HealthWell -->
-          <article class="project reveal" data-category="applications">
-            <div class="visual v-health" aria-hidden="true">
-              <div class="phone">
-                <div class="phone-head"><span>✺ HealthWell</span><span>⋯</span></div>
-                <small>Your health companion</small>
-                <p>How are you<br>feeling today?</p>
-                <div class="phone-pills"><span class="on">Head</span><span>Chest</span><span>Abdomen</span></div>
-                <div class="phone-bar"><i></i></div>
-              </div>
-            </div>
-            <div class="project-info">
-              <div class="project-top"><span class="project-num">03</span><span class="project-meta">Health tool · Web app</span></div>
-              <h3>HealthWell</h3>
-              <p>A symptom-guide prototype with a structured check-in flow and safety-first information.</p>
-              <ul class="tags"><li>HTML / CSS / JS</li><li>Firebase</li><li>Accessibility</li></ul>
-              <div class="project-actions">
-                <button type="button" class="link-btn" data-project="healthwell">Case study <span aria-hidden="true">+</span></button>
-              </div>
-            </div>
-          </article>
-
-          <!-- Big B Royale -->
-          <article class="project reveal" data-category="commerce">
-            <div class="visual v-royale" aria-hidden="true">
-              <div class="crest"><span>B</span><i>✦</i><span>B</span></div>
-              <p class="royale-name">BIG B ROYALE</p>
-              <small>Your ideas. Your style.</small>
-            </div>
-            <div class="project-info">
-              <div class="project-top"><span class="project-num">04</span><span class="project-meta">E-commerce · Catalogue</span></div>
-              <h3>Big B Royale</h3>
-              <p>A personalized-gifts product catalogue designed for browsing and WhatsApp-based ordering.</p>
-              <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li></ul>
-              <div class="project-actions">
-                <button type="button" class="link-btn" data-project="bigb">Case study <span aria-hidden="true">+</span></button>
-              </div>
-            </div>
-          </article>
-
-          <!-- Pathfinder -->
-          <article class="project reveal" data-category="applications">
-            <div class="visual v-path" aria-hidden="true">
-              <div class="dash">
-                <div class="dash-top"><b>Overview</b><span>Today ▾</span></div>
-                <div class="dash-stats"><div><small>Projects</small><b>—</b></div><div><small>Progress</small><b>↗</b></div><div><small>Activity</small><b>●</b></div></div>
-                <div class="dash-chart"><i style="--h:30%"></i><i style="--h:56%"></i><i style="--h:42%"></i><i style="--h:78%"></i><i style="--h:64%"></i><i style="--h:92%"></i><i style="--h:72%"></i></div>
-              </div>
-            </div>
-            <div class="project-info">
-              <div class="project-top"><span class="project-num">05</span><span class="project-meta">Web app · Tracking</span></div>
-              <h3>Pathfinder</h3>
-              <p>A web-based tracking system developed as part of practical project work.</p>
-              <ul class="tags"><li>Web Application</li><li>Tracking</li><li>Dashboard UI</li></ul>
-              <div class="project-actions">
-                <button type="button" class="link-btn" data-project="pathfinder">Case study <span aria-hidden="true">+</span></button>
-              </div>
-            </div>
-          </article>
-        </div>
-        <p class="note">Project visuals are stylized illustrations, not screenshots of the deployed applications.</p>
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section class="section about" id="about" aria-labelledby="about-title">
-      <div class="container about-grid">
-        <div class="about-left reveal">
-          <span class="section-num">(02)</span>
-          <h2 id="about-title">Curiosity<br>into <em>craft.</em></h2>
-          <div class="monogram" aria-hidden="true">EN<span>✺</span></div>
-        </div>
-        <div class="about-right reveal">
-          <p class="about-lead">I believe a good digital product should feel <em>effortless</em> to use, even when there's a lot happening behind the scenes.</p>
-          <p>I'm a Ghana-based developer with a growing portfolio of web applications, storefronts, and design-focused projects. I enjoy connecting frontend craftsmanship with practical backend tools to create experiences that solve real problems.</p>
-          <p>My approach is simple: understand the need, build with intention, test what matters, and keep improving.</p>
-          <ul class="facts">
-            <li><span>Focus</span><b>Full-stack web</b></li>
-            <li><span>Location</span><b>Ghana</b></li>
-            <li><span>Mindset</span><b>Keep learning</b></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- SKILLS -->
-    <section class="section" id="skills" aria-labelledby="skills-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-num">(03)</span>
-          <h2 id="skills-title">The tools behind <em>the work</em></h2>
-          <p class="section-aside">Flexible tools, thoughtful decisions. The goal is always the right approach for the project.</p>
-        </div>
-        <div class="skills">
-          <div class="skill reveal">
-            <span class="skill-num">01</span>
-            <h3>Frontend</h3>
-            <p>Responsive interfaces built for clarity, usability, and performance.</p>
-            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>Next.js</li></ul>
-          </div>
-          <div class="skill reveal">
-            <span class="skill-num">02</span>
-            <h3>Backend &amp; data</h3>
-            <p>Connecting user experiences to authentication, data, and application logic.</p>
-            <ul class="tags"><li>Firebase</li><li>Supabase</li><li>APIs</li><li>TypeScript</li></ul>
-          </div>
-          <div class="skill reveal">
-            <span class="skill-num">03</span>
-            <h3>Design &amp; delivery</h3>
-            <p>Shaping coherent interfaces and moving ideas from concept to launch.</p>
-            <ul class="tags"><li>UI / UX</li><li>Git / GitHub</li><li>Vercel</li><li>Figma / Canva</li></ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROCESS -->
-    <section class="section process" id="process" aria-labelledby="process-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-num">(04)</span>
-          <h2 id="process-title">Simple thinking. <em>Strong execution.</em></h2>
-        </div>
-        <ol class="steps">
-          <li class="step reveal"><span>01</span><h3>Understand</h3><p>Start with the problem, the people using the product, and what success looks like.</p></li>
-          <li class="step reveal"><span>02</span><h3>Design</h3><p>Establish clear information architecture, intuitive flows, and visual direction.</p></li>
-          <li class="step reveal"><span>03</span><h3>Build</h3><p>Develop responsive, maintainable features with reliable integration points.</p></li>
-          <li class="step reveal"><span>04</span><h3>Refine</h3><p>Test functionality, fix rough edges, and improve the experience through iteration.</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="contact" id="contact" aria-labelledby="contact-title">
-      <div class="container">
-        <div class="contact-top">
-          <span class="section-num">(05)</span>
-          <span class="label status"><span class="pulse" aria-hidden="true"></span>Open to projects, collaborations &amp; roles</span>
-        </div>
-        <h2 id="contact-title" class="contact-title reveal">Have an idea?<br>Let's make it <em>real.</em></h2>
-        <div class="contact-bottom">
-          <p class="reveal">Whether you have a project, a collaboration, or a role in mind, I'd love to hear what you're working on.</p>
-          <div class="contact-links reveal">
-            <a id="email-link" class="contact-email" href="#contact" hidden></a>
-            <div class="socials">
-              <a id="github-link" href="#contact" hidden>GitHub <span aria-hidden="true">↗</span></a>
-              <a id="linkedin-link" href="#contact" hidden>LinkedIn <span aria-hidden="true">↗</span></a>
+      <article class="shop" style="--bg:#1f5c43; --fg:#eaf4ee;">
+        <div class="wrap">
+          <h3 class="shop-name">Skillmate</h3>
+          <div class="shop-row">
+            <p class="shop-desc">A marketplace where students find and book services from other students on campus.</p>
+            <p class="shop-stack">Web app<br>JavaScript, Supabase</p>
+            <div class="shop-links">
+              <button type="button" data-project="skillmate">Read case study</button>
+              <a href="https://skillmate-six.vercel.app/login.html" target="_blank" rel="noopener noreferrer">Visit site<span class="sr-only"> (opens in a new tab)</span></a>
             </div>
           </div>
         </div>
-      </div>
-      <footer class="footer">
-        <div class="container footer-inner">
-          <span>© <span id="year">2026</span> Ezekiel Nyarku</span>
-          <span>Designed &amp; developed with intention.</span>
-          <a href="#top">Back to top ↑</a>
+      </article>
+
+      <article class="shop" style="--bg:#f1cbbd; --fg:#4f1e12;">
+        <div class="wrap">
+          <h3 class="shop-name">Lucy Perfumes</h3>
+          <div class="shop-row">
+            <p class="shop-desc">An online shop for a fragrance brand, built around showing the product well and making it easy to buy.</p>
+            <p class="shop-stack">Online store<br>Web design, Firebase</p>
+            <div class="shop-links">
+              <button type="button" data-project="lucy">Read case study</button>
+              <a href="https://lucy-perfumes-ghana.vercel.app/" target="_blank" rel="noopener noreferrer">Visit site<span class="sr-only"> (opens in a new tab)</span></a>
+            </div>
+          </div>
         </div>
-      </footer>
+      </article>
+
+      <article class="shop" style="--bg:#bfe0cc; --fg:#0f3b26;">
+        <div class="wrap">
+          <h3 class="shop-name">HealthWell</h3>
+          <div class="shop-row">
+            <p class="shop-desc">A symptom guide that walks people through a check-in and points them to safe next steps.</p>
+            <p class="shop-stack">Prototype<br>HTML, CSS, JavaScript, Firebase</p>
+            <div class="shop-links">
+              <button type="button" data-project="healthwell">Read case study</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="shop" style="--bg:#000000; --fg:#d9ad55;">
+        <div class="wrap">
+          <h3 class="shop-name">Big B Royale</h3>
+          <div class="shop-row">
+            <p class="shop-desc">A catalogue of personalised gifts, with orders placed straight through WhatsApp.</p>
+            <p class="shop-stack">Product catalogue<br>Next.js, TypeScript, Tailwind</p>
+            <div class="shop-links">
+              <button type="button" data-project="bigb">Read case study</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="shop" style="--bg:#ff6a2b; --fg:#1c0800;">
+        <div class="wrap">
+          <h3 class="shop-name">Pathfinder</h3>
+          <div class="shop-row">
+            <p class="shop-desc">A tracking system built during practical project work, for keeping progress and activity in one place.</p>
+            <p class="shop-stack">Web app<br>Dashboard and tracking</p>
+            <div class="shop-links">
+              <button type="button" data-project="pathfinder">Read case study</button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="about" class="about wrap" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <div class="about-text">
+        <p class="lead">A good website should feel easy to use, even when a lot is happening behind it.</p>
+        <p>I'm a developer based in Ghana. Most of what I build sits where a clean interface meets a practical backend: sign-ins, product data, orders, and bookings that just work.</p>
+        <p>I work the same way on every project. I find out what people actually need, design the simplest flow that does it, build it so it holds up, and keep refining after launch.</p>
+      </div>
+      <dl class="tools">
+        <div><dt>Frontend</dt><dd>HTML, CSS, JavaScript, React, Next.js</dd></div>
+        <div><dt>Backend and data</dt><dd>Firebase, Supabase, APIs, TypeScript</dd></div>
+        <div><dt>Design and shipping</dt><dd>Figma, Canva, Git and GitHub, Vercel</dd></div>
+      </dl>
+    </section>
+
+    <section id="contact" class="contact wrap" aria-labelledby="contact-title">
+      <h2 id="contact-title">Have a project in mind? Tell me about it.</h2>
+      <ul class="contact-links">
+        <li><a id="email-link" href="#contact" hidden></a></li>
+        <li><a id="github-link" href="#contact" hidden>GitHub</a></li>
+        <li><a id="linkedin-link" href="#contact" hidden>LinkedIn</a></li>
+      </ul>
     </section>
   </main>
 
+  <footer class="site-footer wrap">
+    <p>© <span id="year">2026</span> Ezekiel Nyarku</p>
+    <a href="#main">Back to top</a>
+  </footer>
+
   <dialog class="case" id="case-dialog" aria-labelledby="dialog-title">
-    <div class="case-inner">
-      <button type="button" class="case-close" aria-label="Close project details">✕</button>
-      <p class="label" id="dialog-category">Case study</p>
-      <h2 id="dialog-title"></h2>
-      <p id="dialog-summary" class="case-summary"></p>
-      <div class="case-cols">
-        <div><h3>Project focus</h3><p id="dialog-focus"></p></div>
-        <div><h3>Technologies</h3><p id="dialog-stack"></p></div>
-      </div>
-      <a id="dialog-live" class="btn btn-dark" href="#" target="_blank" rel="noopener noreferrer" hidden>Visit project <span aria-hidden="true">↗</span></a>
-    </div>
+    <button type="button" class="case-close">Close</button>
+    <p id="dialog-category" class="case-kind"></p>
+    <h2 id="dialog-title"></h2>
+    <p id="dialog-summary" class="case-summary"></p>
+    <h3>What I focused on</h3>
+    <p id="dialog-focus"></p>
+    <h3>Built with</h3>
+    <p id="dialog-stack"></p>
+    <a id="dialog-live" class="case-live" href="#" target="_blank" rel="noopener noreferrer" hidden>Visit site<span class="sr-only"> (opens in a new tab)</span></a>
   </dialog>
 </body>
 </html>
