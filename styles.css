@@ -18,7 +18,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
 body {
   margin: 0;
   background: var(--paper);
@@ -40,6 +40,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 /* Header */
 .site-header {
+  position: sticky; top: 0; z-index: 5; background: var(--paper);
   display: flex; align-items: baseline; justify-content: space-between; gap: 24px;
   padding-block: 22px;
 }
@@ -49,6 +50,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 .site-header nav { display: flex; gap: clamp(16px, 3vw, 36px); }
 .site-header nav a { text-decoration: none; }
+.site-header nav a[aria-current="true"] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .site-header nav a:hover { color: var(--link); text-decoration: underline; text-underline-offset: 4px; }
 
 /* Intro */
@@ -79,18 +81,23 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .shop:focus-within .shop-name { font-variation-settings: 'wdth' 112; }
 .shop-row {
   display: grid;
-  grid-template-columns: minmax(0, 46ch) minmax(0, 1fr) auto;
-  gap: 20px 48px; align-items: end;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 24px 48px; align-items: end;
   margin-top: clamp(24px, 3vw, 40px);
 }
+.shop-text { max-width: 46ch; }
 .shop-desc { font-size: var(--step-1); line-height: 1.35; }
-.shop-stack { opacity: .8; }
-.shop-links { display: flex; gap: 28px; }
+.shop-stack { margin-top: 10px; opacity: .8; }
+.shop-links { display: flex; align-items: center; gap: 8px; }
 .shop-links a, .shop-links button {
-  background: none; border: 0; padding: 4px 0;
-  font-weight: 600; text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 2px;
+  min-height: 48px; padding: 12px 22px;
+  background: none; border: 2px solid currentColor;
+  font-weight: 600; text-decoration: none;
 }
-.shop-links a:hover, .shop-links button:hover { text-decoration-thickness: 4px; }
+.shop-links button:hover { text-decoration: underline; text-underline-offset: 4px; }
+/* the one action that should stand out: go to the real site */
+.shop-links .primary { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+.shop-links .primary:hover { text-decoration: underline; text-underline-offset: 4px; }
 .shop :focus-visible { outline-color: currentColor; }
 
 /* About */
@@ -117,7 +124,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .contact-links { list-style: none; padding: 0; margin-top: 40px; display: flex; flex-wrap: wrap; gap: 12px 40px; }
 .contact-links li:has(a[hidden]) { display: none; }
 .contact-links a {
-  font-size: var(--step-2); font-weight: 600; color: var(--link);
+  font-family: var(--display); font-variation-settings: "wdth" 90; font-size: clamp(2rem, 4.4vw, 4rem); line-height: 1.1; font-weight: 600; color: var(--link);
   text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px;
 }
 .contact-links a:hover { text-decoration-thickness: 4px; }
@@ -156,6 +163,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* Responsive */
 @media (max-width: 900px) {
   .shop-row { grid-template-columns: 1fr; align-items: start; }
+  .shop-links { flex-wrap: wrap; }
   .about { grid-template-columns: 1fr; }
   .tools { grid-column: auto; grid-template-columns: 1fr; }
 }

@@ -100,3 +100,18 @@ if (portfolioConfig.email && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(portfolioConfig.e
 }
 
 document.getElementById('year').textContent = new Date().getFullYear();
+
+/* Show which section you're in */
+const navLinks = [...document.querySelectorAll('.site-header nav a')];
+if ('IntersectionObserver' in window) {
+  const spy = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      navLinks.forEach(a => {
+        if (a.getAttribute('href') === `#${entry.target.id}`) a.setAttribute('aria-current', 'true');
+        else a.removeAttribute('aria-current');
+      });
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  ['work', 'about', 'contact'].forEach(id => spy.observe(document.getElementById(id)));
+}
